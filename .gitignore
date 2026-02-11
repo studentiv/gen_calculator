@@ -1,0 +1,60 @@
+﻿# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ / Android Studio
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# VS Code (uncomment if you do not want to share workspace settings)
+# .vscode/
+
+# Dart / Flutter / Pub
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub/
+.pub-cache/
+build/
+coverage/
+**/doc/api/
+**/ios/Flutter/.last_build_id
+
+# Generated Flutter files
+**/generated_plugin_registrant.dart
+
+# Obfuscation / symbolication
+app.*.symbols
+app.*.map.json
+
+# Android
+/android/app/debug/
+/android/app/profile/
+/android/app/release/
+
+# iOS / macOS Xcode user data
+**/ios/**/xcuserdata/
+**/ios/**/DerivedData/
+**/macos/**/xcuserdata/
+**/macos/**/DerivedData/
+
+# Optional local env files
+.env
+.env.*
+!.env.example
+
+# Flutter version manager (if used)
+.fvm/
